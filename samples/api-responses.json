@@ -1,0 +1,62 @@
+{
+  "signup": {
+    "user": {
+      "id": "665f1a2b3c4d5e6f7a8b9c0d",
+      "name": "John Doe",
+      "email": "john@example.com"
+    },
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."
+  },
+  "note_list_item": {
+    "note_id": "NOTE_001",
+    "title": "Project Planning",
+    "content": "Discussed sprint goals and API design...",
+    "tags": ["work", "meeting"],
+    "category": "Work",
+    "summary": null,
+    "actionItems": [],
+    "isArchived": false,
+    "isPublic": false,
+    "shareId": null,
+    "aiUsed": false,
+    "updated_at": "2026-05-14T12:00:00.000Z",
+    "created_at": "2026-05-14T10:00:00.000Z"
+  },
+  "ai_generate_summary": {
+    "summary": "Weekly project planning discussion covering UI mockups and API structure.",
+    "action_items": ["Prepare UI mockups", "Review API structure"],
+    "suggested_title": "Sprint Planning Notes"
+  },
+  "dashboard_stats": {
+    "totalNotes": 12,
+    "archivedCount": 2,
+    "recentlyEdited": [
+      {
+        "note_id": "NOTE_001",
+        "title": "Project Planning",
+        "updated_at": "2026-05-14T12:00:00.000Z"
+      }
+    ],
+    "mostUsedTags": [
+      { "tag": "work", "count": 5 },
+      { "tag": "personal", "count": 3 }
+    ],
+    "aiUsage": {
+      "notesWithAi": 4,
+      "totalGenerations": 7
+    },
+    "weeklyActivity": [
+      { "date": "2026-05-11", "count": 2 },
+      { "date": "2026-05-12", "count": 5 }
+    ]
+  },
+  "shared_note_public": {
+    "title": "Sprint Planning Notes",
+    "content": "Full note text visible without login...",
+    "tags": ["work"],
+    "category": "Work",
+    "summary": "Weekly project planning discussion...",
+    "actionItems": ["Prepare UI mockups"],
+    "updated_at": "2026-05-14T12:00:00.000Z"
+  }
+}

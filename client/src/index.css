@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    @apply bg-slate-50 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100;
+  }
+}
+
+@layer components {
+  .auth-bg {
+    @apply bg-gradient-to-br from-violet-700 via-indigo-700 to-slate-900;
+  }
+
+  .card {
+    @apply rounded-2xl border border-slate-200/80 bg-white dark:border-slate-700 dark:bg-slate-900;
+  }
+
+  .input-field {
+    @apply mt-1 w-full rounded-lg border border-slate-200 bg-slate-50 px-3 py-2.5 text-sm outline-none transition focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 dark:border-slate-600 dark:bg-slate-800;
+  }
+
+  .btn-primary {
+    @apply w-full rounded-lg bg-indigo-600 py-2.5 text-sm font-medium text-white shadow-sm transition hover:bg-indigo-700 disabled:opacity-50;
+  }
+
+  .btn-secondary {
+    @apply rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-medium transition hover:bg-slate-50 dark:border-slate-600 dark:bg-slate-800 dark:hover:bg-slate-700;
+  }
+
+  .btn-accent {
+    @apply rounded-lg bg-emerald-600 px-3 py-2 text-sm font-medium text-white transition hover:bg-emerald-700 disabled:opacity-50;
+  }
+
+  .nav-link {
+    @apply rounded-lg px-3 py-1.5 text-sm font-medium text-slate-600 transition hover:bg-slate-100 hover:text-indigo-600 dark:text-slate-300 dark:hover:bg-slate-700;
+  }
+
+  .nav-link-active {
+    @apply bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300;
+  }
+
+  .stat-card {
+    @apply card p-5 transition hover:shadow-md;
+  }
+
+  .page-title {
+    @apply text-2xl font-bold tracking-tight text-slate-900 dark:text-white;
+  }
+
+  .quill-editor .ql-toolbar {
+    @apply rounded-t-xl border-slate-200 bg-slate-50 dark:border-slate-600 dark:bg-slate-800;
+  }
+
+  .quill-editor .ql-container {
+    @apply min-h-[280px] rounded-b-xl border-slate-200 text-base dark:border-slate-600;
+  }
+
+  .quill-editor .ql-editor {
+    @apply min-h-[260px] text-slate-800 dark:text-slate-100;
+  }
+
+  .dark .quill-editor .ql-stroke {
+    stroke: #cbd5e1;
+  }
+
+  .dark .quill-editor .ql-fill {
+    fill: #cbd5e1;
+  }
+
+  .dark .quill-editor .ql-picker-label {
+    color: #cbd5e1;
+  }
+
+  .ql-content img {
+    @apply max-w-full rounded-lg;
+  }
+}
